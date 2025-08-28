@@ -208,6 +208,7 @@ let y = 20
 console.log(x<y && x==10)
 
 console.log(x>y || x==7)
+// sdnjsnd
 
 // 4.Check if a number is between 10 and 20 (inclusive) using logical operators.
 
